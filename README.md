@@ -21,4 +21,7 @@ I am a passionate IT student at STI College, driven by a curiosity for technolog
 - 🌟 Completed Git & GitHub Setup 2024
 - 🔭 I’m currently working on my final API project.
 
+## 😜 Fun Facts
+- ⚽ Football is My First Love.
+- 🎮 My Highest Score on Block Blast is 1,489,420!
 Thanks for stopping by!
